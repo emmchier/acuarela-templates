@@ -1,0 +1,175 @@
+/* packages/create-acuarela-templates/templates/todo-list/react-vite/store-zustand/src/features/todo/todo.css */
+:root {
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-800: #1f2937;
+  --blue-600: #2563eb;
+  --text: #111827;
+  --white: #fff;
+  --black: #000;
+}
+
+.ads-t-container {
+  width: 100%;
+  max-width: 28rem;
+  min-width: 320px;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.ads-t-inputSection {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.ads-t-inputWrapper {
+  position: relative;
+  border-radius: 6px;
+  transition: box-shadow 0.15s ease;
+}
+
+.ads-t-inputWrapper:focus-within {
+  box-shadow: 0 0 0 2px var(--blue-600);
+}
+
+.ads-t-textInput {
+  width: 320px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--text);
+  outline: none;
+  box-shadow: none;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ads-t-checkBtnContainer {
+  position: absolute;
+  right: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.ads-t-checkBtn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--black);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.ads-t-checkBtn:hover {
+  background: var(--gray-200);
+}
+
+.ads-t-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  background: transparent;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: background-color 0.15s ease;
+  min-height: 44px;
+  gap: 8px;
+}
+
+.ads-t-item:hover {
+  background: var(--gray-100);
+}
+
+.ads-t-dragHandle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: var(--gray-800);
+  cursor: grab;
+  opacity: 0.5;
+  transition: opacity 0.15s ease;
+}
+
+.ads-t-dragHandle:hover {
+  opacity: 1;
+}
+
+.ads-t-dragHandle:active {
+  cursor: grabbing;
+}
+
+.ads-t-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.ads-t-text {
+  flex: 1;
+  cursor: pointer;
+  user-select: none;
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: break-word;
+  padding: 4px 0;
+}
+
+.ads-t-text:hover {
+  color: var(--blue-600);
+}
+
+.ads-t-editInput {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  padding: 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.ads-t-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.ads-t-item:hover .ads-t-actions {
+  opacity: 1;
+}
+
+.ads-t-iconBtn {
+  padding: 6px;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--black);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  min-width: 28px;
+  min-height: 28px;
+}
+
+.ads-t-iconBtn:hover {
+  background: var(--gray-200);
+}
